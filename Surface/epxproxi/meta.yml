@@ -1,0 +1,8 @@
+name: epxproxi
+topologies:
+- file: epxproxi.top
+  molecule: EPP
+  structure: epxproxi.gro
+  forcefield: GAFF
+  charge: 2.0431
+  chargesi: true

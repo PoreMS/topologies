@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these topologies, please cite this repository and the force field references given in the catalog of the README."
+title: "topologies: GROMACS topologies for pore simulations with PoreMS and PoreSim"
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/PoreMS/topologies"
+abstract: "GROMACS topologies and structures of solvents, reactants, catalysts and surface groups for molecular simulations of silica pores with PoreMS and PoreSim."
+keywords:
+  - molecular dynamics
+  - GROMACS
+  - topology
+  - force field
+  - GAFF
+  - silica
+  - pore
+authors:
+  - family-names: Högler
+    given-names: Marc
+    email: hoegler@itt.uni-stuttgart.de
+    affiliation: "University of Stuttgart"
+    orcid: "https://orcid.org/0000-0002-8325-7789"

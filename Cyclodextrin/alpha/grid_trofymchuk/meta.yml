@@ -1,0 +1,7 @@
+name: alpha grid trofymchuk
+topologies:
+- file: acd.top
+  molecule: ACD
+  structure: acd.gro
+  forcefield: GAFF
+  charge: 0.96

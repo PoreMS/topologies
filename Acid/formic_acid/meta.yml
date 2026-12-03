@@ -1,0 +1,19 @@
+name: formic acid
+publications:
+- https://doi.org/10.1021/acscatal.4c02626
+topologies:
+- file: formic_acid.top
+  molecule: 1OOH
+  structure: formic_acid.gro
+  forcefield: GAFF
+  charge: 0.0
+- file: formic_acid_gaff2.top
+  molecule: 1OOH
+  forcefield: GAFF2
+  source: AmberTools
+  charge: 0.0
+- file: formic_acid_schnabel_virtual.top
+  molecule: 1OOH
+  forcefield: Schnabel et al. (2007), GAFF2 force constants
+  source: Schnabel et al., Chem. Phys. Lett. 435 (2007) 268
+  charge: 0.0

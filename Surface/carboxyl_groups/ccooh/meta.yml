@@ -1,0 +1,14 @@
+name: carboxyl groups ccooh
+publications:
+- https://doi.org/10.1021/acs.organomet.6c00033
+topologies:
+- file: ACS.top
+  molecule: ACS
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.96
+- file: ACSG.top
+  molecule: ACSG
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.64

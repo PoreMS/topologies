@@ -1,0 +1,17 @@
+name: 1-heptanol
+topologies:
+- file: 1-heptanol.top
+  molecule: 7OL
+  structure: 1-heptanol.gro
+  forcefield: GAFF
+  source: FreeSolv mobley_5079234, converted with acpype
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s10822-014-9747-x
+- file: 1-heptanol_DC.top
+  molecule: 7OL
+  forcefield: GAFF-DC
+  source: FreeSolv mobley_5079234, charges from Hydroxynator
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s10822-014-9747-x

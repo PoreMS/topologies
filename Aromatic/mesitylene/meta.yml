@@ -1,0 +1,10 @@
+name: mesitylene
+publications:
+- https://doi.org/10.1021/acscatal.6c01499
+topologies:
+- file: TMB.top
+  molecule: TMB
+  structure: TMB.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0

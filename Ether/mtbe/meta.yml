@@ -1,0 +1,10 @@
+name: mtbe
+topologies:
+- file: MTBE.itp
+  molecule: MTB
+  structure: MTBE.gro
+  forcefield: OPLS-AA
+  source: LigParGen
+  charge: 0.0
+  references:
+  - https://doi.org/10.1093/nar/gkx312

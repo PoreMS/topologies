@@ -1,0 +1,11 @@
+name: cyclohexane
+publications:
+- https://doi.org/10.1021/acs.jpcc.3c01974
+topologies:
+- file: cyclohexane.top
+  molecule: C6N
+  structure: cyclohexane.gro
+  forcefield: Nikitin et al. (2014)
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s00894-014-2143-6

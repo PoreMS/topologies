@@ -1,0 +1,10 @@
+name: 1 alkenes c16
+publications:
+- https://doi.org/10.1039/d5cy01483b
+topologies:
+- file: c16.top
+  molecule: 16C
+  structure: c16.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0

@@ -1,0 +1,11 @@
+name: hexane
+publications:
+- https://doi.org/10.1021/acs.jpcc.3c01974
+topologies:
+- file: hexane.top
+  molecule: 6AN
+  structure: hexane.gro
+  forcefield: Nikitin et al. (2014)
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s00894-014-2143-6

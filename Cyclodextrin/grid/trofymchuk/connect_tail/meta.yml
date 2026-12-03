@@ -1,0 +1,9 @@
+name: grid trofymchuk connect tail
+topologies:
+- file: cydtail.top
+  molecule: CYT
+  structure: cydtail.gro
+  forcefield: GAFF
+  charge: 1.3741
+  chargesi: true
+  review: the topology has 40 atoms, cydtail.gro only 37

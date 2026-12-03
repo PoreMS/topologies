@@ -1,0 +1,22 @@
+name: cyclooctene
+publications:
+- https://doi.org/10.1021/jacs.4c18171
+topologies:
+- file: 10_mer_cyclooctene.top
+  molecule: XCY
+  structure: 10_mer_cyclooctene.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0
+- file: 5_mer_cyclooctene.top
+  molecule: 5CY
+  structure: 5_mer_cyclooctene.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0
+- file: 8_mer_cyclooctene.top
+  molecule: 8CY
+  structure: 8_mer_cyclooctene.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0

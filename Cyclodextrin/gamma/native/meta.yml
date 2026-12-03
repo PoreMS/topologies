@@ -1,0 +1,9 @@
+name: gamma native
+topologies:
+- file: gcd.itp
+  molecule: GCD
+  structure: gcd.gro
+  forcefield: GLYCAM06
+  charge: 0.0
+  references:
+  - https://doi.org/10.1002/jcc.20820

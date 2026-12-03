@@ -1,0 +1,7 @@
+name: product5
+topologies:
+- file: product5.top
+  molecule: PRD5
+  structure: product5.gro
+  forcefield: GAFF
+  charge: 0.0

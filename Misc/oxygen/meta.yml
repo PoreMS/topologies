@@ -1,0 +1,8 @@
+name: oxygen
+topologies:
+- file: oxygen.top
+  molecule: OXY
+  structure: oxygen.gro
+  forcefield: null
+  source: built by hand
+  charge: 0.0

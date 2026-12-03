@@ -1,0 +1,13 @@
+name: grid huq tail
+topologies:
+- file: cydtail.top
+  molecule: CYT
+  structure: cydtail.gro
+  forcefield: GAFF
+  charge: 0.8158
+  chargesi: true
+- file: cydtail_new.top
+  molecule: CYT
+  forcefield: GAFF
+  charge: 1.3881
+  chargesi: true

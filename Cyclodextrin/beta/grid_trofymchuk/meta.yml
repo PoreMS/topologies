@@ -1,0 +1,7 @@
+name: beta grid trofymchuk
+topologies:
+- file: bcd.top
+  molecule: BCD
+  structure: bcd.gro
+  forcefield: GAFF
+  charge: 0.96

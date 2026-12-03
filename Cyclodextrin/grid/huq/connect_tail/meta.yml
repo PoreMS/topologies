@@ -1,0 +1,7 @@
+name: grid huq connect tail
+topologies:
+- file: cydtail.top
+  molecule: CYT
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0

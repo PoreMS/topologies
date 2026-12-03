@@ -1,0 +1,7 @@
+name: gamma grid trofymchuk
+topologies:
+- file: gcd.top
+  molecule: GCD
+  structure: gcd.gro
+  forcefield: GAFF
+  charge: 0.96

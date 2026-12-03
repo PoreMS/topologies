@@ -1,0 +1,10 @@
+name: 1 alkenes c18
+publications:
+- https://doi.org/10.1039/d5cy01483b
+topologies:
+- file: c18.top
+  molecule: 18C
+  structure: c18.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0

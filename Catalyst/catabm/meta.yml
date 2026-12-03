@@ -1,0 +1,13 @@
+name: catabm
+topologies:
+- file: catabm.top
+  molecule: CAB
+  structure: catabm.gro
+  forcefield: GAFF
+  charge: 1.0682
+  chargesi: true
+- file: catabmg.itp
+  molecule: CABG
+  forcefield: GAFF
+  charge: 0.7482
+  chargesi: true

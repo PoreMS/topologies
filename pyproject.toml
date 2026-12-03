@@ -1,0 +1,51 @@
+[project]
+name = "topologies"
+version = "0.1.0"
+description = "GROMACS topologies and structures for molecular simulations with PoreMS and PoreSim."
+readme = "README.md"
+# data under CC BY 4.0, the code in tools/ and tests/ under the GPL; see README
+license = "CC-BY-4.0 AND GPL-3.0-or-later"
+license-files = ["LICENSE", "LICENSES/*"]
+authors = [{ name = "Marc Högler" }]
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6.0"]
+
+[project.urls]
+Homepage = "https://github.com/PoreMS/topologies"
+Issues = "https://github.com/PoreMS/topologies/issues"
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+# only needed for tools/amber_to_gro.py and tools/neutralize.py
+amber = ["parmed>=4.2"]
+
+[tool.uv]
+# a data collection with helper scripts, not an installable package
+package = false
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+# lint the tools only; the scripts and notebooks next to the molecules are
+# records of how a topology was made and stay as they were used
+include = ["tools/*.py", "tests/*.py"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "C4",  # flake8-comprehensions
+    "RUF", # ruff-specific rules
+]
+[tool.ruff.lint.per-file-ignores]
+"tools/catalog.py" = ["RUF001"]  # "×" and "⚠" are meant
+"tests/test_tools.py" = ["RUF001"]

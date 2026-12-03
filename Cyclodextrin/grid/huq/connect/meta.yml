@@ -1,0 +1,13 @@
+name: grid huq connect
+topologies:
+- file: cydtail.top
+  molecule: CYT
+  structure: cydtail.gro
+  forcefield: GAFF
+  charge: 0.0
+- file: cydtail_new.top
+  molecule: CYT
+  forcefield: GAFF
+  charge: -0.9295
+  review: net charge -0.9295 without a silicon anchor, while cydtail.top in the same
+    folder is neutral

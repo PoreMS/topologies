@@ -1,0 +1,11 @@
+name: c18
+topologies:
+- file: c18.top
+  molecule: C18
+  structure: c18.gro
+  forcefield: GAFF
+  charge: 0.96
+- file: c18g.itp
+  molecule: C18G
+  forcefield: GAFF
+  charge: 0.64

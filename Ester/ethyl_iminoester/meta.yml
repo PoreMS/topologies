@@ -1,0 +1,8 @@
+name: ethyl iminoester
+topologies:
+- file: EIE.top
+  molecule: EIE
+  structure: EIE.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0

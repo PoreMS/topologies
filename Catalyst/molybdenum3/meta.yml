@@ -1,0 +1,18 @@
+name: molybdenum3
+publications:
+- https://doi.org/10.1021/jacs.4c18171
+topologies:
+- file: mo3_anion.top
+  molecule: MO3A
+  structure: mo3_anion.gro
+  forcefield: GAFF
+  charge: -1.0
+- file: mo3_kation.top
+  molecule: MO3K
+  structure: mo3_kation.gro
+  forcefield: GAFF
+  charge: 1.96
+- file: mo3_kation_temp.top
+  molecule: MO3K
+  forcefield: GAFF
+  charge: 1.96

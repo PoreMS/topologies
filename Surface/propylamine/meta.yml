@@ -1,0 +1,11 @@
+name: propylamine
+topologies:
+- file: propylamine.top
+  molecule: PPA
+  structure: propylamine.gro
+  forcefield: GAFF
+  charge: 0.96
+- file: propylamineg.itp
+  molecule: PPAG
+  forcefield: GAFF
+  charge: 0.64

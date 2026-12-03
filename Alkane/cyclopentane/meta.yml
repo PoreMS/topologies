@@ -1,0 +1,11 @@
+name: cyclopentane
+publications:
+- https://doi.org/10.1021/acs.jpcc.3c01974
+topologies:
+- file: cyclopentane.top
+  molecule: C5N
+  structure: cyclopentane.gro
+  forcefield: Nikitin et al. (2014)
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s00894-014-2143-6

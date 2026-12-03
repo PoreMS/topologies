@@ -1,0 +1,10 @@
+name: cyclic beta ketoester
+publications:
+- https://doi.org/10.1021/acscatal.6c01499
+topologies:
+- file: PRR.top
+  molecule: PRR
+  structure: PRR.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0

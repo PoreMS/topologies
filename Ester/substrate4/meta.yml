@@ -1,0 +1,7 @@
+name: substrate4
+topologies:
+- file: substrate4.top
+  molecule: SUB4
+  structure: substrate4.gro
+  forcefield: GAFF
+  charge: 0.0

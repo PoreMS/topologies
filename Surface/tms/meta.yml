@@ -1,0 +1,13 @@
+name: tms
+publications:
+- https://doi.org/10.1021/acscatal.4c02626
+topologies:
+- file: TMS.top
+  molecule: TMS
+  structure: tms.gro
+  forcefield: GAFF
+  charge: 0.96
+- file: TMSG.top
+  molecule: TMSG
+  forcefield: GAFF
+  charge: 0.64

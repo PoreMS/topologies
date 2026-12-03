@@ -1,0 +1,15 @@
+name: carboxyl groups c2ccooh
+publications:
+- https://doi.org/10.1021/acs.organomet.6c00033
+topologies:
+- file: PCS.top
+  molecule: PCS
+  structure: PCS.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.96
+- file: PCSG.top
+  molecule: PCSG
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.64

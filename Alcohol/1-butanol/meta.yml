@@ -1,0 +1,19 @@
+name: 1-butanol
+publications:
+- https://doi.org/10.1021/acs.jpcc.3c01974
+topologies:
+- file: 1-butanol.top
+  molecule: 4OL
+  structure: 1-butanol.gro
+  forcefield: GAFF
+  source: FreeSolv mobley_1019269, converted with acpype
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s10822-014-9747-x
+- file: 1-butanol_DC.top
+  molecule: 4OL
+  forcefield: GAFF-DC
+  source: FreeSolv mobley_1019269, charges from Hydroxynator
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s10822-014-9747-x

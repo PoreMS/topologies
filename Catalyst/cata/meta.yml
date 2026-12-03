@@ -1,0 +1,13 @@
+name: cata
+topologies:
+- file: cata.top
+  molecule: CAT
+  structure: cata.gro
+  forcefield: GAFF
+  charge: 1.0307
+  chargesi: true
+- file: catag.itp
+  molecule: CATG
+  forcefield: GAFF
+  charge: 0.7107
+  chargesi: true

@@ -1,0 +1,9 @@
+name: beta native
+topologies:
+- file: bcd.itp
+  molecule: BCD
+  structure: bcd.gro
+  forcefield: GLYCAM06
+  charge: 0.0
+  references:
+  - https://doi.org/10.1002/jcc.20820

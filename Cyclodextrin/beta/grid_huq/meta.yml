@@ -1,0 +1,8 @@
+name: beta grid huq
+topologies:
+- file: bcd.top
+  molecule: BCD
+  structure: bcd.gro
+  forcefield: GAFF
+  charge: -0.04
+  chargesi: true

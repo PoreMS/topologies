@@ -1,0 +1,10 @@
+name: cu-catalyst cat pore
+publications:
+- https://doi.org/10.1021/acscatal.6c01499
+topologies:
+- file: cat_pore.top
+  molecule: CAT
+  structure: cat_pore.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 1.96

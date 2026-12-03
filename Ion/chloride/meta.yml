@@ -1,0 +1,7 @@
+name: chloride
+topologies:
+- file: chloride.top
+  molecule: CL
+  structure: chloride.gro
+  forcefield: null
+  charge: -1.0

@@ -1,0 +1,12 @@
+name: nitrophenol
+publications:
+- https://doi.org/10.1007/s10450-022-00356-w
+topologies:
+- file: nitrophenol.top
+  molecule: PNP
+  structure: nitrophenol.gro
+  forcefield: GAFF
+  source: FreeSolv mobley_2751110, converted with acpype
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s10822-014-9747-x

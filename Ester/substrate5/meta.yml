@@ -1,0 +1,7 @@
+name: substrate5
+topologies:
+- file: substrate5.top
+  molecule: SUB5
+  structure: substrate5.gro
+  forcefield: GAFF
+  charge: 0.0

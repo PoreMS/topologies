@@ -1,0 +1,25 @@
+name: dioxane
+publications:
+- https://doi.org/10.1021/acscatal.4c02626
+topologies:
+- file: dioxane.top
+  molecule: DOX
+  structure: dioxane.gro
+  forcefield: GAFF
+  source: FreeSolv mobley_6739648, converted with acpype
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s10822-014-9747-x
+- file: dioxane_gaff2.top
+  molecule: DOX
+  forcefield: GAFF2
+  source: AmberTools
+  charge: 0.0
+- file: dioxane_oplsaa_ligpargen.top
+  molecule: DIOX
+  forcefield: OPLS-AA
+  source: M3-Small-Molecules, models/AA/oplsaa-LigParGen/DIOX_LigParGen.itp
+  charge: 0.0
+  license: Apache-2.0
+  references:
+  - https://doi.org/10.1093/nar/gkx312

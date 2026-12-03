@@ -1,0 +1,10 @@
+name: 1 4 diene
+publications:
+- https://doi.org/10.1021/acs.organomet.6c00033
+topologies:
+- file: product.top
+  molecule: PRD
+  structure: product.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0

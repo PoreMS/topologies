@@ -1,0 +1,33 @@
+name: acetonitrile
+topologies:
+- file: acetonitrile.top
+  molecule: ACN
+  structure: acetonitrile.gro
+  forcefield: GAFF
+  source: FreeSolv mobley_7532833, converted with acpype
+  charge: 0.0
+  references:
+  - https://doi.org/10.1007/s10822-014-9747-x
+- file: acetonitrile_gaff2.top
+  molecule: ACN
+  forcefield: GAFF2
+  source: AmberTools
+  charge: 0.0
+- file: acetonitrile_marburg.itp
+  molecule: ACN2
+  forcefield: CGenFF
+  source: Fischer, van Maaren, Ditz, van der Spoel (2015)
+  charge: 0.0
+  license: third-party
+- file: acetonitrile_trappe-eh.top
+  molecule: ACN
+  forcefield: TraPPE-EH
+  charge: 0.0
+  references:
+  - https://doi.org/10.1021/jp0504827
+- file: acetonitrile_trappe-ua.top
+  molecule: ACN
+  forcefield: TraPPE-UA
+  charge: 0.0
+  references:
+  - https://doi.org/10.1021/jp0504827

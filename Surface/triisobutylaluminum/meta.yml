@@ -1,0 +1,8 @@
+name: triisobutylaluminum
+topologies:
+- file: triisobutylaluminum.top
+  molecule: TBA
+  structure: triisobutylaluminum.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.96

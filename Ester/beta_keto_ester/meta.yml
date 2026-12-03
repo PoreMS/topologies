@@ -1,0 +1,10 @@
+name: beta keto ester
+publications:
+- https://doi.org/10.1021/acscatal.6c01499
+topologies:
+- file: BKE.top
+  molecule: BKE
+  structure: BKE.gro
+  forcefield: GAFF
+  source: AmberTools, converted with ParmEd
+  charge: 0.0

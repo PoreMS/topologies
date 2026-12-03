@@ -1,0 +1,18 @@
+name: Water
+publications:
+- https://doi.org/10.1021/acs.jpcc.3c01974
+topologies:
+- file: tip3p.top
+  molecule: SOL
+  structure: tip3p.gro
+  forcefield: TIP3P
+  charge: 0.0
+  references:
+  - https://doi.org/10.1063/1.445869
+- file: tip4p2005.top
+  molecule: SOL
+  structure: tip4p2005.gro
+  forcefield: TIP4P/2005
+  charge: 0.0
+  references:
+  - https://doi.org/10.1063/1.2121687

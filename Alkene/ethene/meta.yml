@@ -1,0 +1,7 @@
+name: ethene
+topologies:
+- file: ethene.top
+  molecule: 2EN
+  structure: ethene.gro
+  forcefield: GAFF
+  charge: 0.0

@@ -1,0 +1,8 @@
+name: sodium
+topologies:
+- file: sodium.top
+  molecule: NA
+  structure: sodium.gro
+  forcefield: null
+  source: built by hand
+  charge: 1.0

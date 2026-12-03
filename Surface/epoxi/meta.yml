@@ -1,0 +1,13 @@
+name: epoxi
+topologies:
+- file: epoxi.top
+  molecule: EPX
+  structure: epoxi.gro
+  forcefield: GAFF
+  charge: 1.083
+  chargesi: true
+- file: epoxig.itp
+  molecule: EPXG
+  forcefield: GAFF
+  charge: 0.763
+  chargesi: true

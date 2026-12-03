@@ -1,0 +1,13 @@
+name: dmdms
+topologies:
+- file: dmdms.top
+  molecule: DMS
+  structure: dmdms.gro
+  forcefield: GAFF
+  charge: 1.06
+  chargesi: true
+- file: dmdmsg.itp
+  molecule: DMSG
+  forcefield: GAFF
+  charge: 0.74
+  chargesi: true
