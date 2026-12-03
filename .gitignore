@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+uv.lock
+*.egg-info/
+build/
+dist/
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+.ipynb_checkpoints/
+
+# GROMACS backups and scratch output
+\#*#
+mdout.mdp
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
