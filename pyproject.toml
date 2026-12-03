@@ -8,7 +8,7 @@ license = "CC-BY-4.0 AND GPL-3.0-or-later"
 license-files = ["LICENSE", "LICENSES/*"]
 authors = [{ name = "Marc Högler" }]
 requires-python = ">=3.12"
-dependencies = ["pyyaml>=6.0"]
+dependencies = ["pyyaml>=6.0.4"]
 
 [project.urls]
 Homepage = "https://github.com/PoreMS/topologies"
