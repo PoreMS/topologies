@@ -17,7 +17,7 @@ Issues = "https://github.com/PoreMS/topologies/issues"
 [dependency-groups]
 dev = ["pytest", "ruff"]
 # only needed for tools/amber_to_gro.py and tools/neutralize.py
-amber = ["parmed>=4.2"]
+amber = ["parmed>=4.3.1"]
 
 [tool.uv]
 # a data collection with helper scripts, not an installable package
