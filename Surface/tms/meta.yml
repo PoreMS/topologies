@@ -1,6 +1,4 @@
 name: tms
-publications:
-- https://doi.org/10.1021/acscatal.4c02626
 topologies:
 - file: TMS.top
   molecule: TMS
