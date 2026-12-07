@@ -1,6 +1,4 @@
 name: cyclooctene
-publications:
-- https://doi.org/10.1021/jacs.4c18171
 topologies:
 - file: 10_mer_cyclooctene.top
   molecule: XCY

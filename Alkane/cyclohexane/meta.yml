@@ -1,6 +1,4 @@
 name: cyclohexane
-publications:
-- https://doi.org/10.1021/acs.jpcc.3c01974
 topologies:
 - file: cyclohexane.top
   molecule: C6N

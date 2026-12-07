@@ -1,6 +1,4 @@
 name: 1 alkenes c14
-publications:
-- https://doi.org/10.1039/d5cy01483b
 topologies:
 - file: c14.top
   molecule: 14C

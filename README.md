@@ -81,8 +81,6 @@ uv run ruff check && uv run ruff format --check
 
    ```yaml
    name: methanol
-   publications:                 # optional: papers that used the molecule
-     - https://doi.org/...
    topologies:
      - file: methanol.top
        molecule: MOL             # name in [ moleculetype ]
@@ -107,7 +105,7 @@ uv run ruff check && uv run ruff format --check
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [formic_acid](Acid/formic_acid) | `formic_acid.top` | GAFF | 0 | [10.1021/acscatal.4c02626](https://doi.org/10.1021/acscatal.4c02626) |
+| [formic_acid](Acid/formic_acid) | `formic_acid.top` | GAFF | 0 |  |
 |  | `formic_acid_gaff2.top` | GAFF2 | 0 | AmberTools |
 |  | `formic_acid_schnabel_virtual.top` | Schnabel et al. (2007), GAFF2 force constants | 0 | Schnabel et al., Chem. Phys. Lett. 435 (2007) 268 |
 
@@ -115,54 +113,54 @@ uv run ruff check && uv run ruff format --check
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [1-butanol](Alcohol/1-butanol) | `1-butanol.top` | GAFF | 0 | FreeSolv mobley_1019269, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974)) |
+| [1-butanol](Alcohol/1-butanol) | `1-butanol.top` | GAFF | 0 | FreeSolv mobley_1019269, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `1-butanol_DC.top` | GAFF-DC | 0 | FreeSolv mobley_1019269, charges from Hydroxynator ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 | [1-heptanol](Alcohol/1-heptanol) | `1-heptanol.top` | GAFF | 0 | FreeSolv mobley_5079234, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `1-heptanol_DC.top` | GAFF-DC | 0 | FreeSolv mobley_5079234, charges from Hydroxynator ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 | [1-pentanol](Alcohol/1-pentanol) | `1-pentanol.top` | GAFF | 0 | FreeSolv mobley_5759258, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `1-pentanol_DC.top` | GAFF-DC | 0 | FreeSolv mobley_5759258, charges from Hydroxynator ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
-| [1-propanol](Alcohol/1-propanol) | `1-propanol.top` | GAFF | 0 | FreeSolv mobley_313406, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974)) |
+| [1-propanol](Alcohol/1-propanol) | `1-propanol.top` | GAFF | 0 | FreeSolv mobley_313406, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `1-propanol_DC.top` | GAFF-DC | 0 | FreeSolv mobley_313406, charges from Hydroxynator ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
-| [ethanol](Alcohol/ethanol) | `ethanol.top` | GAFF | 0 | FreeSolv mobley_2310185, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974)) |
+| [ethanol](Alcohol/ethanol) | `ethanol.top` | GAFF | 0 | FreeSolv mobley_2310185, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `ethanol_DC.top` | GAFF-DC | 0 | FreeSolv mobley_2310185, charges from Hydroxynator ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 | [glycerol](Alcohol/glycerol) | `glycerol.top` | GAFF | 0 | FreeSolv mobley_3259411, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `glycerol_DC.top` | GAFF-DC | 0 | FreeSolv mobley_3259411, charges from Hydroxynator ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
-| [methanol](Alcohol/methanol) | `methanol.top` | GAFF | 0 | FreeSolv mobley_1636752, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974), [10.1021/acscatal.6c01499](https://doi.org/10.1021/acscatal.6c01499)) |
+| [methanol](Alcohol/methanol) | `methanol.top` | GAFF | 0 | FreeSolv mobley_1636752, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `methanol_DC.top` | GAFF-DC | 0 | FreeSolv mobley_1636752, charges from Hydroxynator ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 
 ### Alkane
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [cyclohexane](Alkane/cyclohexane) | `cyclohexane.top` | Nikitin et al. (2014) | 0 | [10.1007/s00894-014-2143-6](https://doi.org/10.1007/s00894-014-2143-6), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974) |
-| [cyclopentane](Alkane/cyclopentane) | `cyclopentane.top` | Nikitin et al. (2014) | 0 | [10.1007/s00894-014-2143-6](https://doi.org/10.1007/s00894-014-2143-6), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974) |
-| [heptane](Alkane/heptane) | `heptane.top` | Nikitin et al. (2014) | 0 | [10.1007/s00894-014-2143-6](https://doi.org/10.1007/s00894-014-2143-6), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974) |
+| [cyclohexane](Alkane/cyclohexane) | `cyclohexane.top` | Nikitin et al. (2014) | 0 | [10.1007/s00894-014-2143-6](https://doi.org/10.1007/s00894-014-2143-6) |
+| [cyclopentane](Alkane/cyclopentane) | `cyclopentane.top` | Nikitin et al. (2014) | 0 | [10.1007/s00894-014-2143-6](https://doi.org/10.1007/s00894-014-2143-6) |
+| [heptane](Alkane/heptane) | `heptane.top` | Nikitin et al. (2014) | 0 | [10.1007/s00894-014-2143-6](https://doi.org/10.1007/s00894-014-2143-6) |
 | [hexadecane](Alkane/hexadecane) | `hexadecane.top` | Nikitin et al. (2014) | 0 | [10.1007/s00894-014-2143-6](https://doi.org/10.1007/s00894-014-2143-6) |
-| [hexane](Alkane/hexane) | `hexane.top` | Nikitin et al. (2014) | 0 | [10.1007/s00894-014-2143-6](https://doi.org/10.1007/s00894-014-2143-6), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974) |
+| [hexane](Alkane/hexane) | `hexane.top` | Nikitin et al. (2014) | 0 | [10.1007/s00894-014-2143-6](https://doi.org/10.1007/s00894-014-2143-6) |
 
 ### Alkene
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [1_alkenes/c12](Alkene/1_alkenes/c12) | `c12.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1039/d5cy01483b](https://doi.org/10.1039/d5cy01483b)) |
-| [1_alkenes/c14](Alkene/1_alkenes/c14) | `c14.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1039/d5cy01483b](https://doi.org/10.1039/d5cy01483b)) |
-| [1_alkenes/c16](Alkene/1_alkenes/c16) | `c16.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1039/d5cy01483b](https://doi.org/10.1039/d5cy01483b)) |
-| [1_alkenes/c18](Alkene/1_alkenes/c18) | `c18.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1039/d5cy01483b](https://doi.org/10.1039/d5cy01483b)) |
-| [cyclooctene](Alkene/cyclooctene) | `cyclooctene.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1021/jacs.4c18171](https://doi.org/10.1021/jacs.4c18171)) |
+| [1_alkenes/c12](Alkene/1_alkenes/c12) | `c12.top` | GAFF | 0 | AmberTools, converted with ParmEd |
+| [1_alkenes/c14](Alkene/1_alkenes/c14) | `c14.top` | GAFF | 0 | AmberTools, converted with ParmEd |
+| [1_alkenes/c16](Alkene/1_alkenes/c16) | `c16.top` | GAFF | 0 | AmberTools, converted with ParmEd |
+| [1_alkenes/c18](Alkene/1_alkenes/c18) | `c18.top` | GAFF | 0 | AmberTools, converted with ParmEd |
+| [cyclooctene](Alkene/cyclooctene) | `cyclooctene.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 | [ethene](Alkene/ethene) | `ethene.top` | GAFF | 0 |  |
 
 ### Aromatic
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [benzene](Aromatic/benzene) | `benzene.top` | GAFF | 0 | FreeSolv mobley_3053621, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974), [10.1021/jacs.4c18171](https://doi.org/10.1021/jacs.4c18171), [10.1021/acs.organomet.6c00033](https://doi.org/10.1021/acs.organomet.6c00033), [10.1007/s10450-022-00356-w](https://doi.org/10.1007/s10450-022-00356-w)) |
-| [mesitylene](Aromatic/mesitylene) | `TMB.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1021/acscatal.6c01499](https://doi.org/10.1021/acscatal.6c01499)) |
+| [benzene](Aromatic/benzene) | `benzene.top` | GAFF | 0 | FreeSolv mobley_3053621, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
+| [mesitylene](Aromatic/mesitylene) | `TMB.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 | [naphthalene](Aromatic/naphthalene) | `naphthalene.top` | GAFF | 0 | FreeSolv mobley_282648, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
-| [nitrophenol](Aromatic/nitrophenol) | `nitrophenol.top` | GAFF | 0 | FreeSolv mobley_2751110, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1007/s10450-022-00356-w](https://doi.org/10.1007/s10450-022-00356-w)) |
-| [pyridine](Aromatic/pyridine) | `pyridine.top` | GAFF | 0 | FreeSolv mobley_296847, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974)) |
-| [pyrrole](Aromatic/pyrrole) | `pyrrole.top` | GAFF | 0 | FreeSolv mobley_2837389, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974)) |
+| [nitrophenol](Aromatic/nitrophenol) | `nitrophenol.top` | GAFF | 0 | FreeSolv mobley_2751110, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
+| [pyridine](Aromatic/pyridine) | `pyridine.top` | GAFF | 0 | FreeSolv mobley_296847, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
+| [pyrrole](Aromatic/pyrrole) | `pyrrole.top` | GAFF | 0 | FreeSolv mobley_2837389, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `pyrrole_gaff2.top` | GAFF2 | 0 | AmberTools |
-| [toluene](Aromatic/toluene) | `toluene.top` | GAFF | 0 | FreeSolv mobley_1873346, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974), [10.1039/d5cy01483b](https://doi.org/10.1039/d5cy01483b)) |
+| [toluene](Aromatic/toluene) | `toluene.top` | GAFF | 0 | FreeSolv mobley_1873346, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 
 ### Catalyst
 
@@ -172,9 +170,9 @@ uv run ruff check && uv run ruff format --check
 |  | `catag.itp` | GAFF | 0.7107 † |  |
 | [catabm](Catalyst/catabm) | `catabm.top` | GAFF | 1.0682 † |  |
 |  | `catabmg.itp` | GAFF | 0.7482 † |  |
-| [cu-catalyst/cat](Catalyst/cu-catalyst/cat) | `cat.top` | GAFF | 1 | AmberTools, converted with ParmEd ([10.1021/acscatal.6c01499](https://doi.org/10.1021/acscatal.6c01499)) |
-| [cu-catalyst/cat_pore](Catalyst/cu-catalyst/cat_pore) | `cat_pore.top` | GAFF | 1.96 | AmberTools, converted with ParmEd ([10.1021/acscatal.6c01499](https://doi.org/10.1021/acscatal.6c01499)) |
-| [molybdenum3](Catalyst/molybdenum3) | `mo3_anion.top` | GAFF | -1 | [10.1021/jacs.4c18171](https://doi.org/10.1021/jacs.4c18171) |
+| [cu-catalyst/cat](Catalyst/cu-catalyst/cat) | `cat.top` | GAFF | 1 | AmberTools, converted with ParmEd |
+| [cu-catalyst/cat_pore](Catalyst/cu-catalyst/cat_pore) | `cat_pore.top` | GAFF | 1.96 | AmberTools, converted with ParmEd |
+| [molybdenum3](Catalyst/molybdenum3) | `mo3_anion.top` | GAFF | -1 |  |
 |  | `mo3_kation.top` | GAFF | 1.96 |  |
 |  | `mo3_kation_temp.top` | GAFF | 1.96 |  |
 
@@ -202,7 +200,7 @@ uv run ruff check && uv run ruff format --check
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [beta_keto_ester](Ester/beta_keto_ester) | `BKE.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1021/acscatal.6c01499](https://doi.org/10.1021/acscatal.6c01499)) |
+| [beta_keto_ester](Ester/beta_keto_ester) | `BKE.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 | [ethyl_iminoester](Ester/ethyl_iminoester) | `EIE.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 | [product4](Ester/product4) | `product4.top` | GAFF | 0 |  |
 | [product5](Ester/product5) | `product5.top` | GAFF | 0 |  |
@@ -220,17 +218,17 @@ uv run ruff check && uv run ruff format --check
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [dioxane](Heterocycle/dioxane) | `dioxane.top` | GAFF | 0 | FreeSolv mobley_6739648, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acscatal.4c02626](https://doi.org/10.1021/acscatal.4c02626)) |
+| [dioxane](Heterocycle/dioxane) | `dioxane.top` | GAFF | 0 | FreeSolv mobley_6739648, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `dioxane_gaff2.top` | GAFF2 | 0 | AmberTools |
 |  | `dioxane_oplsaa_ligpargen.top` | OPLS-AA | 0 | M3-Small-Molecules, models/AA/oplsaa-LigParGen/DIOX_LigParGen.itp ([10.1093/nar/gkx312](https://doi.org/10.1093/nar/gkx312)) — license: Apache-2.0 |
-| [tetrahydrofuran](Heterocycle/tetrahydrofuran) | `tetrahydrofuran.top` | GAFF | 0 | FreeSolv mobley_8882696, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974)) |
+| [tetrahydrofuran](Heterocycle/tetrahydrofuran) | `tetrahydrofuran.top` | GAFF | 0 | FreeSolv mobley_8882696, converted with acpype ([10.1007/s10822-014-9747-x](https://doi.org/10.1007/s10822-014-9747-x)) |
 |  | `tetrahydrofuran_gaff2.top` | GAFF2 | 0 | AmberTools |
 
 ### Imide
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [maleimide](Imide/maleimide) | `NMM.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1021/acscatal.6c01499](https://doi.org/10.1021/acscatal.6c01499)) |
+| [maleimide](Imide/maleimide) | `NMM.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 
 ### Ion
 
@@ -254,7 +252,7 @@ uv run ruff check && uv run ruff format --check
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [cyclooctene](Polymers/cyclooctene) | `10_mer_cyclooctene.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1021/jacs.4c18171](https://doi.org/10.1021/jacs.4c18171)) |
+| [cyclooctene](Polymers/cyclooctene) | `10_mer_cyclooctene.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 |  | `5_mer_cyclooctene.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 |  | `8_mer_cyclooctene.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 
@@ -262,14 +260,14 @@ uv run ruff check && uv run ruff format --check
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [1_4_diene](Products/1_4_diene) | `product.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1021/acs.organomet.6c00033](https://doi.org/10.1021/acs.organomet.6c00033)) |
-| [cyclic_beta_ketoester](Products/cyclic_beta_ketoester) | `PRR.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1021/acscatal.6c01499](https://doi.org/10.1021/acscatal.6c01499)) |
+| [1_4_diene](Products/1_4_diene) | `product.top` | GAFF | 0 | AmberTools, converted with ParmEd |
+| [cyclic_beta_ketoester](Products/cyclic_beta_ketoester) | `PRR.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 
 ### Substrates
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [1_6_enyne](Substrates/1_6_enyne) | `substrate.top` | GAFF | 0 | AmberTools, converted with ParmEd ([10.1021/acs.organomet.6c00033](https://doi.org/10.1021/acs.organomet.6c00033)) |
+| [1_6_enyne](Substrates/1_6_enyne) | `substrate.top` | GAFF | 0 | AmberTools, converted with ParmEd |
 
 ### Surface
 
@@ -277,9 +275,9 @@ uv run ruff check && uv run ruff format --check
 |---|---|---|---|---|
 | [c18](Surface/c18) | `c18.top` | GAFF | 0.96 |  |
 |  | `c18g.itp` | GAFF | 0.64 |  |
-| [carboxyl_groups/c2ccooh](Surface/carboxyl_groups/c2ccooh) | `PCS.top` | GAFF | 0.96 | AmberTools, converted with ParmEd ([10.1021/acs.organomet.6c00033](https://doi.org/10.1021/acs.organomet.6c00033)) |
+| [carboxyl_groups/c2ccooh](Surface/carboxyl_groups/c2ccooh) | `PCS.top` | GAFF | 0.96 | AmberTools, converted with ParmEd |
 |  | `PCSG.top` | GAFF | 0.64 | AmberTools, converted with ParmEd |
-| [carboxyl_groups/ccooh](Surface/carboxyl_groups/ccooh) | `ACS.top` | GAFF | 0.96 | AmberTools, converted with ParmEd ([10.1021/acs.organomet.6c00033](https://doi.org/10.1021/acs.organomet.6c00033)) |
+| [carboxyl_groups/ccooh](Surface/carboxyl_groups/ccooh) | `ACS.top` | GAFF | 0.96 | AmberTools, converted with ParmEd |
 |  | `ACSG.top` | GAFF | 0.64 | AmberTools, converted with ParmEd |
 | [dmdms](Surface/dmdms) | `dmdms.top` | GAFF | 1.06 † |  |
 |  | `dmdmsg.itp` | GAFF | 0.74 † |  |
@@ -296,7 +294,7 @@ uv run ruff check && uv run ruff format --check
 
 | Folder | Topology | Force field | Net charge | Source |
 |---|---|---|---|---|
-| [Water](Water) | `tip3p.top` | TIP3P | 0 | [10.1063/1.445869](https://doi.org/10.1063/1.445869), [10.1021/acs.jpcc.3c01974](https://doi.org/10.1021/acs.jpcc.3c01974) |
+| [Water](Water) | `tip3p.top` | TIP3P | 0 | [10.1063/1.445869](https://doi.org/10.1063/1.445869) |
 |  | `tip4p2005.top` | TIP4P/2005 | 0 | [10.1063/1.2121687](https://doi.org/10.1063/1.2121687) |
 
 † Net charge does not fit the surface scheme; it was balanced with `CHARGESI` before (see [Surface groups](#surface-groups)).

@@ -1,6 +1,4 @@
 name: ethanol
-publications:
-- https://doi.org/10.1021/acs.jpcc.3c01974
 topologies:
 - file: ethanol.top
   molecule: 2OL

@@ -1,6 +1,4 @@
 name: cyclopentane
-publications:
-- https://doi.org/10.1021/acs.jpcc.3c01974
 topologies:
 - file: cyclopentane.top
   molecule: C5N

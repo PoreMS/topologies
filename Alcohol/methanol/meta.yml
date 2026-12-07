@@ -1,7 +1,4 @@
 name: methanol
-publications:
-- https://doi.org/10.1021/acs.jpcc.3c01974
-- https://doi.org/10.1021/acscatal.6c01499
 topologies:
 - file: methanol.top
   molecule: 1OL

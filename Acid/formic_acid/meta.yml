@@ -1,6 +1,4 @@
 name: formic acid
-publications:
-- https://doi.org/10.1021/acscatal.4c02626
 topologies:
 - file: formic_acid.top
   molecule: 1OOH

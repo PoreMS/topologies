@@ -1,7 +1,4 @@
 name: toluene
-publications:
-- https://doi.org/10.1021/acs.jpcc.3c01974
-- https://doi.org/10.1039/d5cy01483b
 topologies:
 - file: toluene.top
   molecule: TOL

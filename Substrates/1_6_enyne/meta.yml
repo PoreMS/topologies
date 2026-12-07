@@ -1,6 +1,4 @@
 name: 1 6 enyne
-publications:
-- https://doi.org/10.1021/acs.organomet.6c00033
 topologies:
 - file: substrate.top
   molecule: SUB

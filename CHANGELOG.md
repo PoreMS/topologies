@@ -14,8 +14,7 @@ First version of the collection.
   reactants, products, catalysts, cyclodextrins, ions and surface groups
   for simulations of silica pores with PoreMS and PoreSim.
 - `meta.yml` in every molecule folder with the molecule name, force field,
-  origin, net charge and references of each topology, and the publications
-  that used the molecule.
+  origin, net charge and references of each topology.
 - The molecule catalog in the README, generated from the `meta.yml` files
   with `tools/catalog.py`.
 - `tools/check.py`, which checks the topologies against `meta.yml` and their

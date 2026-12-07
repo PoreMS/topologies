@@ -64,8 +64,6 @@ def render(root: Path) -> str:
             for i, entry in enumerate(meta.get("topologies") or []):
                 source = entry.get("source", "")
                 refs = entry.get("references") or []
-                if i == 0 and meta.get("publications"):
-                    refs = [*refs, *meta["publications"]]
                 if refs:
                     source = (
                         f"{source} ({_doi_links(refs)})" if source else _doi_links(refs)

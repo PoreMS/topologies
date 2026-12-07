@@ -1,9 +1,4 @@
 name: benzene
-publications:
-- https://doi.org/10.1021/acs.jpcc.3c01974
-- https://doi.org/10.1021/jacs.4c18171
-- https://doi.org/10.1021/acs.organomet.6c00033
-- https://doi.org/10.1007/s10450-022-00356-w
 topologies:
 - file: benzene.top
   molecule: BEN

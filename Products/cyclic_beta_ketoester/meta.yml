@@ -1,6 +1,4 @@
 name: cyclic beta ketoester
-publications:
-- https://doi.org/10.1021/acscatal.6c01499
 topologies:
 - file: PRR.top
   molecule: PRR

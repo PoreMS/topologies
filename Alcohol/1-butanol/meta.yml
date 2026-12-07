@@ -1,6 +1,4 @@
 name: 1-butanol
-publications:
-- https://doi.org/10.1021/acs.jpcc.3c01974
 topologies:
 - file: 1-butanol.top
   molecule: 4OL

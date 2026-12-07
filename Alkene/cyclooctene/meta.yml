@@ -1,6 +1,4 @@
 name: cyclooctene
-publications:
-- https://doi.org/10.1021/jacs.4c18171
 topologies:
 - file: cyclooctene.top
   molecule: C8N

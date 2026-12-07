@@ -1,6 +1,4 @@
 name: nitrophenol
-publications:
-- https://doi.org/10.1007/s10450-022-00356-w
 topologies:
 - file: nitrophenol.top
   molecule: PNP
