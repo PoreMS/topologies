@@ -3,6 +3,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/PoreMS/topologies/ci.yml?branch=main&label=CI)](https://github.com/PoreMS/topologies/actions/workflows/ci.yml)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 [![Tools: GPLv3+](https://img.shields.io/badge/tools-GPLv3%2B-blue)](LICENSES/GPL-3.0-or-later.txt)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25393461.svg)](https://doi.org/10.5281/zenodo.25393461)
 
 GROMACS topologies and structures of solvents, reactants, catalysts and
 surface groups for molecular simulations of silica pores with
@@ -333,6 +334,8 @@ together with this collection. Exceptions:
 
 ## Citation
 
-If you use these topologies, please cite this repository (see
-[CITATION.cff](CITATION.cff)) and the force field references given in the
-catalog.
+If you use these topologies, please cite the
+[Zenodo DOI](https://doi.org/10.5281/zenodo.25393461) of the version you used
+(see also [CITATION.cff](CITATION.cff)) and the force field references given
+in the catalog. The DOI above always resolves to the latest version; v1.0.0 is
+[10.5281/zenodo.25393462](https://doi.org/10.5281/zenodo.25393462).
