@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- The Zenodo DOI in the README.
+
+## [1.0.0] - 2026-12-18
+
 First version of the collection.
 
 ### Added
@@ -25,3 +31,6 @@ First version of the collection.
 - GitHub Actions: `ci.yml` with lint, tests and the topology check, and
   Dependabot updates for GitHub Actions and uv.
 - `CITATION.cff` and `.gitignore`.
+
+[Unreleased]: https://github.com/PoreMS/topologies/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/PoreMS/topologies/releases/tag/v1.0.0

@@ -2,8 +2,15 @@ cff-version: 1.2.0
 message: "If you use these topologies, please cite this repository and the force field references given in the catalog of the README."
 title: "topologies: GROMACS topologies for pore simulations with PoreMS and PoreSim"
 type: dataset
+version: 1.0.0
+date-released: 2026-12-18
 license: CC-BY-4.0
 repository-code: "https://github.com/PoreMS/topologies"
+doi: "10.5281/zenodo.25393462"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25393461"
+    description: "Concept DOI, resolves to the latest version"
 abstract: "GROMACS topologies and structures of solvents, reactants, catalysts and surface groups for molecular simulations of silica pores with PoreMS and PoreSim."
 keywords:
   - molecular dynamics
@@ -19,3 +26,13 @@ authors:
     email: hoegler@itt.uni-stuttgart.de
     affiliation: "University of Stuttgart"
     orcid: "https://orcid.org/0000-0002-8325-7789"
+  - family-names: Kraus
+    given-names: Hamzeh
+    email: kraus@itt.uni-stuttgart.de
+    affiliation: "University of Stuttgart"
+    orcid: "https://orcid.org/0000-0001-9643-4839"
+  - family-names: Hansen
+    given-names: Niels
+    email: hansen@itt.uni-stuttgart.de
+    affiliation: "University of Stuttgart"
+    orcid: "https://orcid.org/0000-0003-4366-6120"
